@@ -140,7 +140,7 @@ class TestVerifyEndpoint(unittest.TestCase):
         data = {
             "model_name": "Facenet",
             "detector_backend": "mtcnn",
-            "img": "https://github.com/serengil/deepface/blob/master/tests/dataset/couple.jpg?raw=true",
+            "img": "https://raw.githubusercontent.com/RabeyaMuna/deepface/master/tests/dataset/couple.jpg",
         }
 
         response = self.app.post("/represent", json=data)
@@ -191,7 +191,7 @@ class TestVerifyEndpoint(unittest.TestCase):
             # image path
             image_path,
             # image url
-            f"https://github.com/serengil/deepface/blob/master/tests/{image_path}?raw=true",
+            f"https://raw.githubusercontent.com/RabeyaMuna/deepface/master/tests/{image_path}",
             # encoded image
             encoded_image,
         ]
